@@ -1,6 +1,6 @@
 # Project 1: PID controller
 
-![PID Math](./pid-equation-all-terms.png)
+![PID Math](../pid-equation-all-terms.png)
 
 The PID controller(above) uses 3 terms with 3 tuned constants, to compute a command that minimizes error. 
 
@@ -24,7 +24,7 @@ The needed understanding for this project is: Integral is the TOTAL error throug
 
 **PROJECT GOAL**: Given a simplified 1-dimensional car model, `Car1D`. Build a PID controller which makes the car’s velocity converge toward a desired velocity. Use provided equation above for reference throughout this project. 
 
-Here is a flow chart of the complete system. Please use this in combination with the provided equations in the top image. Each term in the flowchart is shown in the equation sheet. ![PID FLOW](./flowchart.drawio.png)
+Here is a flow chart of the complete system. Please use this in combination with the provided equations in the top image. Each term in the flowchart is shown in the equation sheet. ![PID FLOW](../flowchart.drawio.png)
 
 0. First make sure you have matplotlib in your enviroment, you can also use numpy if you want to, but it isn't needed. 
 

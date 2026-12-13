@@ -65,6 +65,8 @@ def calculate_desired_acceleration(car: dict, K_P: float, K_I: float = 0.0, K_D:
         dev_gain = K_D * (delta_error / car["dt"])
         # Derivative gain
 
+        car["error_prev"] = controller_error
+
         desired_acceleration = (prop_gain + int_gain + dev_gain, controller_error)
         # Tuple representation for desired_acceleration and error
         return desired_acceleration
